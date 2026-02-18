@@ -1,0 +1,49 @@
+body{
+    background-image:url(image111.jpg);
+    background-repeat: no-repeat;
+    background-position-x: center;
+    background-size:400px 400px;
+    background-position-y: 80px;
+    
+    
+}
+
+h1{
+    text-align: center;
+    color: rgb(38, 41, 40);
+    margin-top: 120px;
+    font-size: 50px;
+    -webkit-text-stroke: 1px rgba(138, 138, 138, 0.825);
+    text-shadow: 2px 2px 5px rgb(228, 249, 1);
+       
+}
+
+form{
+    text-align: center;
+    padding: 8px;       
+}
+
+input[type="text"] 
+   { border: 2px solid black;}
+
+   input[type="password"] {
+       border: 2px solid rgb(0, 0, 0);
+   }
+
+button {
+    border: 2px solid red;
+    background-color: rgb(164, 255, 164);
+    color: rgb(0, 0, 0);
+    border-radius: 6px;
+    padding: 8px;
+    margin: auto;
+    width: 100px;
+    cursor: pointer;
+}
+
+button:hover{
+    background-color: rgb(255, 183, 0);
+    color:black
+    
+}
+
